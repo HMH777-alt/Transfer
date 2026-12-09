@@ -1,0 +1,167 @@
+body {
+  background-color: black;
+  font-family: 'Silkscreen', monospace;
+}
+h1 {
+  color: white;
+  text-align: center;
+  margin: 5px;
+  font-size: 50px;
+}
+button {
+  width: 350px;
+  height: 275px;
+  background-color: black;
+  color: white;
+  font-size: 40px;
+  border: 10px solid white;
+}
+#PPS {
+  font-size: 25px;
+  margin-bottom: 150px;
+}
+.upgrades {
+  display: grid;
+  grid-template-columns: repeat(3, auto);
+  justify-content: center;
+  align-items: center;
+  margin: auto;
+  gap: 10px;
+  width: 5px;
+  height: 5px;
+  margin-top: 150px;
+  overflow: visible;
+}
+.navbar ul {
+  list-style-type: none;
+  background-color: black;
+  padding: 0px;
+  margin: 0px;
+  overflow: hidden;
+}
+.navbar a {
+  display: block;
+  text-decoration: none;
+  padding: 25px;
+  text-align: center;
+  font-size: 25px;
+  color: white;
+}
+.navbar li {
+  float: left;
+  border: 10px solid white;
+  margin: 10px
+}
+.navbar {
+  display: grid;
+  grid-template-columns: repeat(3, auto);
+  place-content: center;
+  margin-bottom: 100px;
+}
+.conf {
+  margin-bottom: 150px;
+  font-size: 75px;
+}
+.pres {
+  margin-bottom: 150px;
+  color: rgb(0, 0, 100);
+  font-size: 40px;
+}
+.prestigeupgrades {
+  display: grid;
+  grid-template-columns: repeat(3, auto);
+  justify-content: center;
+  align-items: center;
+  margin: auto;
+  gap: 10px;
+  width: 5px;
+  height: 5px;
+  margin-top: 50px;
+  overflow: visible;
+}
+.prestigeupgrade {
+  color: blue;
+  background-color: rgb(0, 0, 51);
+  border: 10px solid blue;
+}
+#upgrade2 {
+  display: none;
+}
+#deletebutton {
+  display: block;
+  border: 10px solid red;
+  margin: auto;
+  margin-bottom: 75px;
+}
+#prestige {
+  display: none;
+  border: 10px solid blue !important;
+  background-color: rgb(0, 0, 51);
+}
+#prestige a {
+  color: blue;
+}
+#prestigebutton {
+  display: block;
+  width: 500px;
+  height: 400px;
+  border: 10px solid blue;
+  background-color: rgb(0, 0, 51);
+  color: blue;
+  margin: auto
+}
+#languageSelector {
+  display: block;
+  margin: auto;
+  padding: 50px;
+  background-color: black;
+  color: white;
+  font-size: 50px;
+  border: 10px solid white
+}
+#prestigeboost {
+  font-size: 35px;
+  margin: 50px;
+}
+#acheivements {
+  border: 10px solid gold !important;
+  background-color: rgb(90, 62, 0);
+}
+#acheivements a {
+  color: gold;
+}
+.acheivementcontainer {
+  display: grid;
+  margin: auto;
+  width: 825px;
+  grid-template-columns: repeat(5, auto);
+  gap: 20px;
+}
+.acheivement {
+  display: flex;
+  border: 10px solid red;
+  width: 150px;
+  height: 150px;
+  background-color: rgb(30, 30 ,30);
+  color: rgb(200, 200, 200);
+  justify-content: center;
+  align-items: center;
+  font-size: 40px;
+}
+#ache {
+  color: gold;
+  margin-bottom: 150px;
+  font-size: 75px;
+}
+#acheivementinfo {
+  margin: 100px;
+  font-size: 40px;
+}
+#dimensions {
+  display: none;
+  border: 10px solid blue !important;
+  background-color: rgb(0, 0, 51);
+}
+#dimensions a {
+  color: blue;
+}
